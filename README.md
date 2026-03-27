@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Dimitris 👋
+Backend Developer based in Greece, specializing in PHP and government-scale web applications.
+🔧 What I'm Working On
 
-<!--
-**DiSaps/DiSaps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building dphabits — a habit tracking app with Laravel 11 + React 18 + Inertia.js
+Expanding my skills in modern PHP frameworks and REST API design
+Self-hosting infrastructure: Pi-hole, Nextcloud, Forgejo, Uptime Kuma
 
-Here are some ideas to get you started:
+💼 Professional Work
+Core developer on e-mathiteia, Greece's national apprenticeship management platform under the Ministry of Education. I handle backend development, database design, and feature delivery for a system serving 15,000+ users.
+🛠 Tech Stack
+Daily use:
+PHP · Zend Framework 3 · JavaScript · MySQL/MariaDB · Git · Linux
+Growing:
+Laravel · React · Tailwind CSS · Docker · REST APIs
+Tools:
+VS Code · GitLab · Navicat · WireGuard
+📫 Get in Touch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Email: sapsdim@gmail.com
+LinkedIn: dimitris-sapsanis
